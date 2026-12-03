@@ -1,6 +1,9 @@
+# SPDX-FileCopyrightText: 2026 Kazuki Nakatomi
+# SPDX-License-Identifier: BSD-3-Clause
+
 import rclpy
 from rclpy.node import Node
-from std_msgs.msg import Int16
+from person_msgs.srv import Query   #変更: 作ったQuery型を使う
 
 
 
