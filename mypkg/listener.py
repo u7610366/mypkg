@@ -3,7 +3,6 @@
 
 import rclpy
 from rclpy.node import Node
-from person_msgs.srv import Query   #変更: 作ったQuery型を使う
 from std_msgs.msg import Int16
 
 
