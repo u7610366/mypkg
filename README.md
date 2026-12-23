@@ -6,9 +6,9 @@
 事前にROS 2 Jazzy Jaliscoをインストールしておきます。
 もしros2\ws内部にsrcファイルが無い場合、以下の手順で策してください。
 
-- ```bash
+```bash
 - $ mkdir -p ~/ros2_ws/src
-- ```
+```
 
 ```bash
 $ cd ~/ros2_ws/src
