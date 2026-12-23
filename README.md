@@ -3,12 +3,17 @@
 
 ## インストール方法
 
-インストールするフォルダのディレクトリに移動し
+事前にROS 2 Jazzy Jaliscoをインストールしておき、
 
 ```bash
+$ cd ~/ros2_ws/src
 $ git clone https://github.com/u7610366/mypkg
-$ cd mypkg
+$ cd ~/ros2_ws
+$ colcon build
+$ source install/setup.bash
 ```
+
+を実行します。
 
 ## 使用方法
 
