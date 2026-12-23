@@ -37,4 +37,4 @@ $ source install/setup.bash
 
 ## クレジット及び謝辞
 
-- このパッケージの構成は、千葉工業大学ロボットシステム学の講義資料（上田隆一氏）をもとに作成した。
+- このパッケージの構成は、千葉工業大学ロボットシステム学の [講義資料](https://github.com/tarolab-cit/lectures/tree/main/robosys2026/)（上田隆一氏）をもとに作成した。
