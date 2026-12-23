@@ -4,11 +4,13 @@
 ## インストール方法
 
 事前にROS 2 Jazzy Jaliscoをインストールしておきます。
-もしros2\ws内部にsrcファイルが無い場合、以下の手順で策してください。
 
+もしros2\ws内部にsrcファイルが無い場合、以下の手順で策してください。
 ```bash
-- $ mkdir -p ~/ros2_ws/src
+$ mkdir -p ~/ros2_ws/src
 ```
+
+以下の手順で、ノードをsrc内部にクローンし、colconbuildを実行してください。
 
 ```bash
 $ cd ~/ros2_ws/src
@@ -17,8 +19,6 @@ $ cd ~/ros2_ws
 $ colcon build
 $ source install/setup.bash
 ```
-
-を実行します。
 
 ## 使用方法
 
